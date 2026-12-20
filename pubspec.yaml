@@ -87,6 +87,5 @@ flutter:
     - assets/image/level_3/school_mission/
     - assets/image/level_3/market_mission/
 
-    # Sound effects and background music
-    - assets/sound/
+    # Background music
     - assets/bg_music/
