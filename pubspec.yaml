@@ -1,0 +1,92 @@
+
+name: isla_kwento
+
+description: >
+  ISLA KWENTO - Offline choose-your-adventure math learning game for kids.
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Local offline data storage
+  shared_preferences: ^2.3.2
+  flutter_tts: ^4.2.5
+  audioplayers: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito.ttf
+
+  # ------------------------------------------------------------
+  # GAME ASSETS
+  # ------------------------------------------------------------
+
+  assets:
+    - assets/fonts/Nunito-OFL.txt
+    # Game data / JSON / local configuration
+    - assets/data/
+
+    # Images / backgrounds / characters / maps
+    - assets/image/
+    - assets/image/startupscreenfolder/
+    - assets/image/mainstartscreen/
+    - assets/image/selectionsessionscreen/
+    - assets/image/session1screen/
+    - assets/image/session1screen/theme_selection/
+    - assets/image/session1screen/listen_and_find/
+    - assets/image/session1screen/guide/
+    - assets/image/session1screen/toy_room/
+    - assets/image/session1screen/pet_care/
+    - assets/image/session1screen/cooking/
+    - assets/image/session1screen/house_building/
+    - assets/image/session_pause/
+    - assets/image/session2screen/
+    - assets/image/session3screen/
+    - assets/image/session4screen/
+    - assets/image/session5screen/
+    - assets/image/session6screen/
+    - assets/image/session7screen/
+    - assets/image/session8screen/
+    - assets/image/addition_sessions/
+    - assets/image/card_level/
+    - assets/image/level_1/
+    - assets/image/ingame_buttons/
+    - assets/image/build_image/
+    - assets/image/build_image/build a house/
+    - assets/image/build_image/toy room/
+    - assets/image/build_image/pet care/
+    - assets/image/build_image/cooking time/
+    - assets/image/level_2/
+    - assets/image/level_2/pizza_shop/
+    - assets/image/level_2/fruit_market/
+    - assets/image/level_2/car_garage/
+    - assets/image/level_2/game_shop/
+    - assets/image/level_2/pet_shop/
+    - assets/image/level_2/home/
+    - assets/image/level_3/
+    - assets/image/level_3/car_mission/
+    - assets/image/level_3/cooking_mission/
+    - assets/image/level_3/pet_mission/
+    - assets/image/level_3/space_mission/
+    - assets/image/level_3/school_mission/
+    - assets/image/level_3/market_mission/
+
+    # Sound effects and background music
+    - assets/sound/
+    - assets/bg_music/

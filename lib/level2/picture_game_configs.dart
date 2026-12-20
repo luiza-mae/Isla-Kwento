@@ -1,0 +1,111 @@
+import 'package:flutter/material.dart';
+
+import 'picture_game_config.dart';
+
+const _slots = <Alignment>[
+  Alignment(-0.55, -0.35),
+  Alignment(0.0, -0.45),
+  Alignment(0.52, -0.25),
+  Alignment(-0.68, 0.08),
+  Alignment(-0.2, 0.02),
+  Alignment(0.3, 0.12),
+  Alignment(0.7, 0.22),
+  Alignment(-0.45, 0.5),
+  Alignment(0.05, 0.48),
+  Alignment(0.52, 0.55),
+];
+
+const pictureGameConfigs = <String, PictureGameConfig>{
+  'l2_pizza': PictureGameConfig(
+    missionId: 'l2_pizza',
+    gameName: 'Pizza Shop',
+    backgroundAsset: 'assets/image/level_2/pizza_shop/pizza_shop_bg.png',
+    targetAsset: 'assets/image/level_2/pizza_shop/pizza.png',
+    draggableAssets: [
+      'assets/image/level_2/pizza_shop/olive.png',
+      'assets/image/level_2/pizza_shop/green_pepper.png',
+      'assets/image/level_2/pizza_shop/mushroom.png',
+      'assets/image/level_2/pizza_shop/pepperoni.png',
+      'assets/image/level_2/pizza_shop/piece_tomato.png',
+    ],
+    instructionObjectName: 'toppings',
+    targetSlots: _slots,
+  ),
+  'l2_fruit': PictureGameConfig(
+    missionId: 'l2_fruit',
+    gameName: 'Fruit Market',
+    backgroundAsset: 'assets/image/level_2/fruit_market/fruit_market_bg.png',
+    targetAsset: 'assets/image/level_2/fruit_market/basket.png',
+    draggableAssets: [
+      'assets/image/level_2/fruit_market/apple.png',
+      'assets/image/level_2/fruit_market/banana.png',
+      'assets/image/level_2/fruit_market/grapes.png',
+      'assets/image/level_2/fruit_market/orange.png',
+      'assets/image/level_2/fruit_market/pear.png',
+    ],
+    instructionObjectName: 'fruits',
+    targetSlots: _slots,
+  ),
+  'l2_garage': PictureGameConfig(
+    missionId: 'l2_garage',
+    gameName: 'Car Garage',
+    backgroundAsset: 'assets/image/level_2/car_garage/car_garage_bg.png',
+    targetAsset: 'assets/image/level_2/car_garage/garage.png',
+    draggableAssets: [
+      'assets/image/level_2/car_garage/blue.png',
+      'assets/image/level_2/car_garage/green.png',
+      'assets/image/level_2/car_garage/orange.png',
+      'assets/image/level_2/car_garage/purple.png',
+      'assets/image/level_2/car_garage/red.png',
+      'assets/image/level_2/car_garage/taxi.png',
+    ],
+    instructionObjectName: 'cars',
+    targetSlots: _slots,
+  ),
+  'l2_game': PictureGameConfig(
+    missionId: 'l2_game',
+    gameName: 'Game Shop',
+    backgroundAsset: 'assets/image/level_2/game_shop/game_shop_bg.png',
+    targetAsset: 'assets/image/level_2/game_shop/box.png',
+    draggableAssets: [
+      'assets/image/level_2/game_shop/gold_coin.png',
+      'assets/image/level_2/game_shop/red_coin.png',
+      'assets/image/level_2/game_shop/silver_coin.png',
+      'assets/image/level_2/game_shop/star_coin.png',
+      'assets/image/level_2/game_shop/gyms.png',
+    ],
+    instructionObjectName: 'game items',
+    targetSlots: _slots,
+  ),
+  'l2_pet': PictureGameConfig(
+    missionId: 'l2_pet',
+    gameName: 'Pet Shop',
+    backgroundAsset: 'assets/image/level_2/pet_shop/pet_shop_bg.png',
+    targetAsset: 'assets/image/level_2/pet_shop/pet_bed.png',
+    draggableAssets: [
+      'assets/image/level_2/pet_shop/ball.png',
+      'assets/image/level_2/pet_shop/bear.png',
+      'assets/image/level_2/pet_shop/bone.png',
+      'assets/image/level_2/pet_shop/fish.png',
+      'assets/image/level_2/pet_shop/mouse.png',
+      'assets/image/level_2/pet_shop/rope.png',
+    ],
+    instructionObjectName: 'pet toys',
+    targetSlots: _slots,
+  ),
+  'l2_home': PictureGameConfig(
+    missionId: 'l2_home',
+    gameName: 'Home',
+    backgroundAsset: 'assets/image/level_2/home/home_bg.png',
+    targetAsset: 'assets/image/level_2/home/householder.png',
+    draggableAssets: [
+      'assets/image/level_2/home/book.png',
+      'assets/image/level_2/home/cup.png',
+      'assets/image/level_2/home/lamp.png',
+      'assets/image/level_2/home/pillow.png',
+      'assets/image/level_2/home/plant.png',
+    ],
+    instructionObjectName: 'household items',
+    targetSlots: _slots,
+  ),
+};
